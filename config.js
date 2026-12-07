@@ -35,7 +35,7 @@ window.DEFENCE = {
   defence: {
     start: "2026-12-17T16:00", // YYYY-MM-DDTHH:MM, Paris time
     end: "2026-12-17T18:00",
-    room: "Salle des Actes",
+    room: "Salle W (Toits du DMA)",
     building: "École normale supérieure (ENS-PSL)",
     address: "45 rue d'Ulm, 75005 Paris",
     mapQuery: "École normale supérieure, 45 rue d'Ulm, 75005 Paris",
@@ -43,9 +43,14 @@ window.DEFENCE = {
     calendarUrl: "https://calendar.app.google/dwv2MtcWn7kL8Fh19",
     // (HTML ok) "Finding the room" text, shown above the map
     findRoom:
-      "Check in at the reception (<em>Loge</em>, no. 1 on the map) at 45 rue d'Ulm with your photo ID. " +
-      "Then take <strong>staircase A</strong> up to the <strong>1st floor</strong>: the Salle des Actes is the room on your right.",
-    mapImage: "assets/ens-map.png",
+      "Check in at the reception (<em>Accueil</em>, no. 3 on the map) at 45 rue d'Ulm with your photo ID. " +
+      "Salle W is on the <strong>“Toits du DMA”</strong>, on the <strong>4th floor of the Rataud wing</strong>. " +
+      "The easiest way is to take <strong>staircase B</strong> (circled in blue on the map) and follow the “Toits du DMA” signs.<br><br>" +
+      "<strong>Lifts:</strong> there are lifts in staircase A and in the Rataud wing (at the end of the courtyard on the right), " +
+      "but neither goes straight to the 4th floor. Either walk the rest of the way, or take the lift from the 3rd floor of the Rataud wing up to the 4th floor.",
+    mapImage: "assets/ens-map-rdc.png",
+    mapAlt: "Ground-floor plan of 45 rue d'Ulm: Salle W (4th floor of the Rataud wing) circled in red, staircase B circled in blue",
+    mapCaption: "Ground-floor plan. Salle W is circled in red (it is on the 4th floor, above the Rataud wing); staircase B is circled in blue. Tap the map to enlarge.",
     online: {
       show: true,
       // Tip: leave url empty and put the link in the Google Form confirmation message instead,

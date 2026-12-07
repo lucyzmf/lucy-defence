@@ -139,8 +139,8 @@
       ${D.findRoom || D.mapImage ? `
         <h3>Finding the room</h3>
         ${D.findRoom ? `<p>${D.findRoom}</p>` : ""}
-        ${D.mapImage ? `<a href="${esc(D.mapImage)}" target="_blank" rel="noopener"><img class="map-img" src="${esc(D.mapImage)}" alt="Map of 45 rue d'Ulm with the Salle des Actes (no. 15, next to staircase A) circled in red" loading="lazy"></a>
-          <p class="small muted">Salle des Actes circled in red (no. 15). Tap the map to enlarge.</p>` : ""}` : ""}
+        ${D.mapImage ? `<a href="${esc(D.mapImage)}" target="_blank" rel="noopener"><img class="map-img" src="${esc(D.mapImage)}" alt="${esc(D.mapAlt || "Map of the venue")}" loading="lazy"></a>
+          ${D.mapCaption ? `<p class="small muted">${esc(D.mapCaption)}</p>` : ""}` : ""}` : ""}
       ${calLinks(events.defence)}
       <p><a class="button" href="#register">Register to attend</a></p>
     </section>`;
